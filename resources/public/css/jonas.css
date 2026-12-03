@@ -59,8 +59,19 @@ html {
 .draw-dark-blue {
   color: #3e419c;
 }
+.draw-blue {
+  color: #1023b8;
+}
 .draw-yellow {
   color: #737000;
+  /* color: #cfb53b; */
+}
+.draw-orange {
+  color: #bd8802;
+  /* color: #cfb53b; */
+}
+.draw-violet {
+  color: #730069;
   /* color: #cfb53b; */
 }
 .draw-brown {
@@ -71,6 +82,24 @@ html {
 }
 .draw-wall {
   color: #000000;
+}
+.aoc-2026-02-red {
+  color: #f26565;
+}
+.aoc-2026-02-orange {
+  color: #ffb74a;
+}
+.aoc-2026-02-yellow {
+  color: #ffea2a;
+}
+.aoc-2026-02-green {
+  color: #5cff5f;
+}
+.aoc-2026-02-blue {
+  color: #4f98ff;
+}
+.aoc-2026-02-violet {
+  color: #cc4ffd;
 }
 .inline-code {
   color: #3e419c;
@@ -126,6 +155,9 @@ html {
   .draw-green.adaptive {
     color: #afe1af;
   }
+  .draw-blue.adaptive {
+    color: #b6cfef;
+  }
   .draw-dark-blue.adaptive {
     color: #b6cfef;
   }
@@ -135,11 +167,35 @@ html {
   .draw-yellow.adaptive {
     color: #ffff8f;
   }
+  .draw-orange.adaptive {
+    color: #ffd48f;
+  }
+  .draw-violet.adaptive {
+    color: #feb1f1;
+  }
   .draw-empty.adaptive {
     color: #404040;
   }
   .draw-wall.adaptive {
     color: #ffffff;
+  }
+  .aoc-2026-02-red.adaptive {
+    color: #f26565;
+  }
+  .aoc-2026-02-orange.adaptive {
+    color: #ffb74a;
+  }
+  .aoc-2026-02-yellow.adaptive {
+    color: #ffea2a;
+  }
+  .aoc-2026-02-green.adaptive {
+    color: #5cff5f;
+  }
+  .aoc-2026-02-blue.adaptive {
+    color: #4f98ff;
+  }
+  .aoc-2026-02-violet.adaptive {
+    color: #cc4ffd;
   }
   .inline-code {
     color: #b6cfef;
