@@ -16,6 +16,9 @@ html {
 .mark-err {
   background: #faa0a0;
 }
+.mark-undefined {
+  background: #d7d7d7;
+}
 .mark-uncertain {
   background: #ffff8f;
 }
@@ -112,10 +115,11 @@ html {
   .mark-ok.adaptive {
     background: #1a6b1a;
   }
-  .mark-ok.uncertain {
-    /* background: #d5b60a; */
+  .mark-uncertain.adaptive {
     background: #737000;
-    /* background: #cfb53b; */
+  }
+  .mark-undefined.adaptive {
+    background: #787878;
   }
   .draw-highlight.adaptive {
     color: #737000;
