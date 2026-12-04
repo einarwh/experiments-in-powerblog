@@ -12,9 +12,9 @@
 
 On techno-optimism.
 
-Proclamation of techno-optimism as a declaration of faith. But faith will not do.
+Proclamation of techno-optimism as a declaration of faith. But faith will not do. It is not enough to be optimistic that outcomes will turn out positive for society, we must demand it. It must be made positive by construction. In this talk 
 
-It is not enough to be optimistic that outcomes will turn out positive for society, we must demand it. It must be made positive by construction.
+
 
 - Optimism is irrelevant.
 - Optimism is a distraction.
