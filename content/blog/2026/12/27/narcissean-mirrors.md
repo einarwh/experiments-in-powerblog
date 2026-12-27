@@ -24,7 +24,7 @@ How is it that our apps can offer us these renditions of us? It is because they 
 
 _On March 10th (a Tuesday, remember?), you started playing this song at 08:13, while on your way to work. On your way to work? Yes, you must have been, since your GPS shows that you moved along the path of the road that goes from your home to your office, at bus speed._
 
-But 08:13 on March 10th is just a single log entry, a single snapshot taken of our activities. It is in the aggregation it becomes interesting. When we flick through the snapshots in rapid succession, it becomes a story of our life, viewed from a particular perspective. And aggregating across multiple perspectives, we are caught by many cameras at the same time.
+But 08:13 on March 10th is just a single log entry, a single snapshot taken of our activities. It is in the aggregate it becomes interesting. When we flick through the snapshots in rapid succession, it becomes a story of our life, viewed from a particular perspective. And aggregating across multiple perspectives, we are caught by many cameras at the same time.
 
 All this faithful logging reminds me of a Norwegian movie called [Salmer fra kjøkkenet](https://www.youtube.com/watch?v=UMh5teoUADM) ("Kitchen Stories" in English). In the movie, researchers observe the everyday kitchen routines of single men from the vantage point of a perched chair in the corner. This is the mental image I have of the data gathering apps: as little men in high chairs, silently writing down everything we do. The difference between our lived reality and that in the movie is that there are many more little men, and they are not confined to the kitchen - they follow us everywhere we go, in our pockets. 
 
