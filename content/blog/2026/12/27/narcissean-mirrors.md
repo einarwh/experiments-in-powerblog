@@ -16,7 +16,7 @@ It's the time of year when we catch a glimpse of the data that has been collecte
 
 'Tis the season when our apps shower us with the gift of "our year in review", a sort of rendition of ourselves through the lens of each app: what our favorite song was, how many pages we read, when we made the most posts, who was our most ardent supporter. It is a mirror of sorts, where we both recognize and admire ourselves, looking at all the details. We are excellent recipients for such gifts, since we naturally find ourselves to be fascinating. 
 
-How vital this _interest in ourselves_ is for the appreciation of the gift is evident in how little response we receive when we try to share the rendition with others! Our enthusiastic "look, the app portrayed me like this!" post is our least popular post this year. No-one is quite as interested in ourselves as us. Except maybe the apps, of course, but we'll come back to that.
+How vital this _interest in ourselves_ is for the appreciation of the gift is evident in how little response we receive when we try to share the rendition with others! Our enthusiastic "look, the app portrayed me like this!" post is our least popular post this year. No-one is quite as interested in us as we are. Except maybe the apps, of course, but we'll come back to that.
 
 This is all well and good and innocent enough in itself - we are not bad people for spending five minutes glaring into the Narcissean mirror offered to us by our apps, dazzled by our own reflection. But it's worthwhile to spend a little time thinking about what it represents and how it comes to be. Beyond its immediate and natural appeal, it is a very peculiar gift both to offer and to appreciate.
 
