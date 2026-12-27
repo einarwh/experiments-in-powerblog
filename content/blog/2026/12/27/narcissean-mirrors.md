@@ -4,6 +4,10 @@
 
 :blog-post/published #time/ldt "2026-12-27T10:20:00"
 
+:blog-post/description
+
+It's the time of year when we catch a glimpse of the data that has been collected about us and do nothing.
+
 :page/body
 
 # Narcissean mirrors
